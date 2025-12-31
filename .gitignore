@@ -1,0 +1,7 @@
+.env
+__pycache__
+venv
+exports
+sessions
+
+.pytest_cache
